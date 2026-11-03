@@ -7,6 +7,7 @@ name = "yt-dlp-soundcloud-drm"
 version = "1.0.0"
 description = "A yt-dlp plugin for downloading and decrypting Widevine-protected SoundCloud tracks"
 readme = "README.md"
+license = { text = "Unlicense" }
 requires-python = ">=3.7"
 dependencies = [
     "curl-cffi",

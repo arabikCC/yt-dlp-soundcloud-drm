@@ -51,3 +51,6 @@ python -m yt_dlp --use-postprocessor "Mp4Decrypt:when=before_dl;devicepath=C:\pa
 
 *Created for personal use.*
 
+## License
+
+This project is licensed under [The Unlicense](LICENSE).
